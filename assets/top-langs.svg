@@ -2,17 +2,17 @@
 <text x="25" y="35" fill="#A78BFA" font-size="18" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Top Languages</text>
 <mask id="m"><rect x="25" y="55" width="310" height="8" rx="4" fill="#fff"/></mask>
 <g mask="url(#m)">
-<rect x="25.00" y="55" width="135.05" height="8" fill="#dea584"/>
-<rect x="159.55" y="55" width="90.48" height="8" fill="#3178c6"/>
-<rect x="249.53" y="55" width="47.06" height="8" fill="#e34c26"/>
-<rect x="296.09" y="55" width="23.62" height="8" fill="#7355dd"/>
-<rect x="319.22" y="55" width="11.28" height="8" fill="#a270ba"/>
-<rect x="330.00" y="55" width="5.50" height="8" fill="#3572A5"/>
+<rect x="25.00" y="55" width="116.82" height="8" fill="#3178c6"/>
+<rect x="141.32" y="55" width="115.75" height="8" fill="#dea584"/>
+<rect x="256.57" y="55" width="40.46" height="8" fill="#e34c26"/>
+<rect x="296.53" y="55" width="20.31" height="8" fill="#7355dd"/>
+<rect x="316.34" y="55" width="9.93" height="8" fill="#663399"/>
+<rect x="325.76" y="55" width="9.74" height="8" fill="#a270ba"/>
 </g>
-<circle cx="30" cy="88" r="5" fill="#dea584"/><text x="41" y="92" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Rust 43.4%</text>
-<circle cx="190" cy="88" r="5" fill="#3178c6"/><text x="201" y="92" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">TypeScript 29.0%</text>
-<circle cx="30" cy="113" r="5" fill="#e34c26"/><text x="41" y="117" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">HTML 15.0%</text>
-<circle cx="190" cy="113" r="5" fill="#7355dd"/><text x="201" y="117" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">C# 7.5%</text>
-<circle cx="30" cy="138" r="5" fill="#a270ba"/><text x="41" y="142" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Julia 3.5%</text>
-<circle cx="190" cy="138" r="5" fill="#3572A5"/><text x="201" y="142" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Python 1.6%</text>
+<circle cx="30" cy="88" r="5" fill="#3178c6"/><text x="41" y="92" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">TypeScript 37.5%</text>
+<circle cx="190" cy="88" r="5" fill="#dea584"/><text x="201" y="92" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Rust 37.2%</text>
+<circle cx="30" cy="113" r="5" fill="#e34c26"/><text x="41" y="117" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">HTML 12.9%</text>
+<circle cx="190" cy="113" r="5" fill="#7355dd"/><text x="201" y="117" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">C# 6.4%</text>
+<circle cx="30" cy="138" r="5" fill="#663399"/><text x="41" y="142" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">CSS 3.0%</text>
+<circle cx="190" cy="138" r="5" fill="#a270ba"/><text x="201" y="142" fill="#8B949E" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Julia 3.0%</text>
 </svg>
