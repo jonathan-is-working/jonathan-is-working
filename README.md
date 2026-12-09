@@ -4,13 +4,12 @@
 
 <div align="center">
 
-### software engineer @ p&g · cs student
+software engineer @ p&g, cs student.
 
-interested in **software**, **leverage** and how much one person can actually build.<br />
-i care about making things people *genuinely* find useful.
+interested in computers and how much one person can build with the right tools.
 
-<br />
+i care about making things worth using.
 
-`currently trying to scale myself.`
+currently trying to scale myself.
 
 </div>
