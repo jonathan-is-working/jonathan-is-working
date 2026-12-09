@@ -12,8 +12,6 @@ currently trying to scale myself.
 
 <div align="center">
 
-<img src="assets/activity.svg" alt="contributions" width="100%" />
-
 <img src="assets/top-langs.svg" alt="top languages" />
 
 </div>
